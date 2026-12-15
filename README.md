@@ -5,9 +5,9 @@
 I build practical web tools with vanilla HTML/CSS/JS and write Python desktop utilities for Windows. Currently focused on front-end craft and endpoint security.
 
 <!-- TODO: thay bằng thông tin liên hệ thật của bạn, xóa dòng nào không dùng -->
-[![Email](https://img.shields.io/badge/Email-your.email%40example.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:)
+<!--[![Email](https://img.shields.io/badge/Email-your.email%40example.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-your--profile-0A66C2?style=flat&logo=linkedin&logoColor=white)]()
-
+ -->
 ---
 
 ### 🛠 Tech Stack
